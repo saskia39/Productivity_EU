@@ -1,0 +1,12 @@
+{
+  "name": "saskia_epp_project",
+  "version": "0.0.1",
+  "dependencies": {
+    "@slidev/theme-default": "*",
+    "playwright-chromium": "*",
+    "slidev-theme-academic": "^1.3.0"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^52.14.1"
+  }
+}

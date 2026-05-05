@@ -1,0 +1,129 @@
+Rc files read:
+  NONE
+Latexmk: This is Latexmk, John Collins, 27 Dec. 2024. Version 4.86a.
+No existing .aux file, so I'll make a simple one, and require run of *latex.
+Latexmk: applying rule 'xelatex'...
+Rule 'xelatex':  Reasons for rerun
+Category 'other':
+  Rerun of 'xelatex' forced or previously required:
+    Reason or flag: 'Initial setup'
+
+------------
+Run number 1 of rule 'xelatex'
+------------
+------------
+Running 'xelatex -no-pdf -synctex=1 -interaction=batchmode -file-line-error -shell-escape -recorder  "paper.tex"'
+------------
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex)
+ \write18 enabled.
+entering extended mode
+
+SyncTeX written on paper.synctex.gz.Latexmk: Getting log file 'paper.log'
+Latexmk: Examining 'paper.fls'
+Latexmk: Examining 'paper.log'
+Latexmk: References changed.
+Latexmk: Missing bbl file 'paper.bbl' in following:
+ No file paper.bbl.
+Latexmk: References changed.
+Latexmk: References changed.
+Latexmk: Log file says output to 'paper.xdv'
+Latexmk: Found bibliography file(s):
+  ./main.bib
+Latexmk: applying rule 'bibtex paper'...
+Rule 'bibtex paper':  Reasons for rerun
+Category 'other':
+  Rerun of 'bibtex paper' forced or previously required:
+    Reason or flag: 'Initial set up of rule'
+
+------------
+Run number 1 of rule 'bibtex paper'
+------------
+------------
+Running 'bibtex  "paper.aux"'
+------------
+This is BibTeX, Version 0.99d (TeX Live 2025)
+The top-level auxiliary file: paper.aux
+The style file: unsrtnat.bst
+Database file #1: main.bib
+Latexmk: applying rule 'xelatex'...
+Rule 'xelatex':  Reasons for rerun
+Changed files or newly in use/created:
+  paper.aux
+  paper.bbl
+  paper.out
+
+------------
+Run number 2 of rule 'xelatex'
+------------
+------------
+Running 'xelatex -no-pdf -synctex=1 -interaction=batchmode -file-line-error -shell-escape -recorder  "paper.tex"'
+------------
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex)
+ \write18 enabled.
+entering extended mode
+
+SyncTeX written on paper.synctex.gz.Latexmk: Getting log file 'paper.log'
+Latexmk: Examining 'paper.fls'
+Latexmk: Examining 'paper.log'
+Latexmk: Found input bbl file 'paper.bbl'
+Latexmk: References changed.
+Latexmk: Log file says output to 'paper.xdv'
+Latexmk: Found bibliography file(s):
+  ./main.bib
+Latexmk: applying rule 'bibtex paper'...
+Rule 'bibtex paper':  Reasons for rerun
+Changed files or newly in use/created:
+  paper.aux
+
+------------
+Run number 2 of rule 'bibtex paper'
+------------
+------------
+Running 'bibtex  "paper.aux"'
+------------
+This is BibTeX, Version 0.99d (TeX Live 2025)
+The top-level auxiliary file: paper.aux
+The style file: unsrtnat.bst
+Database file #1: main.bib
+Latexmk: applying rule 'xelatex'...
+Rule 'xelatex':  Reasons for rerun
+Changed files or newly in use/created:
+  paper.aux
+
+------------
+Run number 3 of rule 'xelatex'
+------------
+------------
+Running 'xelatex -no-pdf -synctex=1 -interaction=batchmode -file-line-error -shell-escape -recorder  "paper.tex"'
+------------
+This is XeTeX, Version 3.141592653-2.6-0.999997 (TeX Live 2025) (preloaded format=xelatex)
+ \write18 enabled.
+entering extended mode
+
+SyncTeX written on paper.synctex.gz.Latexmk: Getting log file 'paper.log'
+Latexmk: Examining 'paper.fls'
+Latexmk: Examining 'paper.log'
+Latexmk: Found input bbl file 'paper.bbl'
+Latexmk: Log file says output to 'paper.xdv'
+Latexmk: Found bibliography file(s):
+  ./main.bib
+Latexmk: applying rule 'xdvipdfmx'...
+Rule 'xdvipdfmx':  Reasons for rerun
+Changed files or newly in use/created:
+  paper.xdv
+Category 'changed_source_rules':
+  xelatex
+Category 'no_dest':
+  xdvipdfmx
+
+------------
+Run number 1 of rule 'xdvipdfmx'
+------------
+------------
+Running 'xdvipdfmx -E -o "paper.pdf"  "paper.xdv"'
+------------
+paper.xdv -> paper.pdf
+[1][2][3][4][5][6]
+260558 bytes written
+Latexmk: All targets (paper.xdv paper.pdf) are up-to-date
+
